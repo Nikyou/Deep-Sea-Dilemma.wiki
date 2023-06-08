@@ -40,3 +40,5 @@ Rock1- https://www.pngall.com/rock-png/download/10822
 Rock2 - https://clipart-library.com/clipart/539866.htm
 
 Rock3 - https://www.pngwing.com/en/free-png-bypez
+# Miscellaneous
+default.png (question mark) - World of Warcraft
